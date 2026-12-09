@@ -1,12 +1,7 @@
-<!-- Animated header -->
+﻿<!-- Animated header: cat types -> fireworks -> name + typed roles -->
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&height=220&color=0:04070d,50:0071e3,100:2fc5e0&text=Đặng%20Hải%20Phi&fontColor=ffffff&fontSize=56&fontAlignY=38&desc=Fullstack%20%26%20Backend%20Engineer&descAlignY=58&descSize=22&animation=fadeIn" alt="header" width="100%" />
-
-<a href="https://github.com/phidanghai-spec">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&pause=1200&color=2997FF&center=true&vCenter=true&width=720&lines=Layered+backends+%C2%B7+Redis+%C2%B7+MySQL;On-premise+Agentic+RAG+with+LangGraph+%26+FastMCP;QA+automation%3A+Selenium+%C2%B7+C%23+%C2%B7+.NET;Final-year+SE+student+%40+HUFLIT+%E2%80%94+open+to+internships" alt="Typing SVG" />
-</a>
-
+<img src="https://raw.githubusercontent.com/phidanghai-spec/phidanghai-spec/main/assets/header.svg" alt="Dang Hai Phi - Fullstack and Backend Engineer" width="100%" />
 <br/>
 
 <a href="https://portfolio-v3-azure-two.vercel.app"><img src="https://img.shields.io/badge/Portfolio-0071e3?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" /></a>
@@ -79,6 +74,3 @@ const phi = {
 I'm looking for an internship where I can ship backend systems and the tests that keep them honest.
 Email me at **phidanghai@gmail.com** or open the [portfolio](https://portfolio-v3-azure-two.vercel.app).
 
-<div align="center">
-<img src="https://capsule-render.vercel.app/api?type=waving&height=110&color=0:2fc5e0,50:0071e3,100:04070d&section=footer" alt="footer" width="100%" />
-</div>
